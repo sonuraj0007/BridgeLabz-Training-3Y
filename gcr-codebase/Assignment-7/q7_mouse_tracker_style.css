@@ -1,0 +1,6 @@
+:root { font-family: Arial, sans-serif; background: #f4f6f8; color: #222; }
+body { margin: 0; padding: 25px 16px; }
+.container { max-width: 600px; margin: auto; }
+#trackingBox { width: 400px; height: 400px; max-width: 100%; background: white; border: 2px solid #333; position: relative; overflow: hidden; cursor: crosshair; }
+#coordinates { font-weight: bold; }
+.dot { position: absolute; width: 10px; height: 10px; border-radius: 50%; background: red; transform: translate(-50%, -50%); pointer-events: none; }

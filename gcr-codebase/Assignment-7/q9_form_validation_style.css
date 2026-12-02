@@ -1,0 +1,8 @@
+:root { font-family: Arial, sans-serif; background: #f4f6f8; color: #222; }
+body { margin: 0; padding: 30px 16px; }
+.container { max-width: 480px; margin: auto; padding: 24px; background: white; border-radius: 12px; }
+label { display: block; margin: 12px 0 6px; }
+input { width: 100%; padding: 10px; box-sizing: border-box; }
+.error { display: block; min-height: 18px; color: #c22; }
+button { padding: 10px 18px; margin-top: 12px; cursor: pointer; }
+#successMessage { color: #19743a; font-weight: bold; }

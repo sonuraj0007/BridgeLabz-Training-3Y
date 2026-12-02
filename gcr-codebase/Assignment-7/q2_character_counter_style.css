@@ -1,0 +1,8 @@
+:root { font-family: Arial, sans-serif; background: #f4f6f8; color: #222; }
+body { margin: 0; padding: 30px 16px; }
+.container { max-width: 600px; margin: auto; background: white; padding: 24px; border-radius: 12px; }
+textarea { width: 100%; min-height: 160px; padding: 12px; font: inherit; resize: vertical; box-sizing: border-box; }
+#counter { color: #25803b; font-weight: bold; }
+#counter.warning { color: #d39b00; }
+#counter.danger { color: #d52222; }
+button { padding: 10px 16px; cursor: pointer; }

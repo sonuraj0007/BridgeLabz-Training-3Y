@@ -1,0 +1,9 @@
+:root { font-family: Arial, sans-serif; background: #f4f6f8; }
+body { margin: 0; padding: 30px 16px; }
+.container { max-width: 500px; margin: auto; background: white; padding: 24px; border-radius: 12px; }
+.dropdown { position: relative; display: inline-block; min-width: 220px; }
+button { padding: 11px 15px; cursor: pointer; }
+#dropdownButton { width: 100%; text-align: left; }
+#dropdownOptions { position: absolute; z-index: 2; top: 100%; left: 0; right: 0; padding: 5px; margin: 0; list-style: none; background: white; border: 1px solid #ccc; box-shadow: 0 4px 12px #0002; }
+#dropdownOptions li button { width: 100%; border: 0; background: white; text-align: left; }
+#dropdownOptions li button:hover { background: #e9eef4; }
