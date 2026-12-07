@@ -1,0 +1,34 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Complete Java assignment",
+      "priority": "high",
+      "completed": false
+    },
+    {
+      "id": 2,
+      "title": "Revise HTML and CSS",
+      "priority": "medium",
+      "completed": false
+    },
+    {
+      "id": 3,
+      "title": "Read JavaScript notes",
+      "priority": "low",
+      "completed": true
+    },
+    {
+      "id": 4,
+      "title": "Practice array methods",
+      "priority": "high",
+      "completed": true
+    },
+    {
+      "id": 5,
+      "title": "Prepare for DBMS viva",
+      "priority": "medium",
+      "completed": false
+    }
+  ]
+}

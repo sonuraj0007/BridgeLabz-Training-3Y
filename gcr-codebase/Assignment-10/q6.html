@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Q6 - User Registration</title>
+<style>body{font-family:Arial,sans-serif;max-width:550px;margin:35px auto;padding:20px}form{display:grid;gap:10px}input{padding:10px;border:1px solid #aaa;border-radius:5px}button{padding:10px;cursor:pointer}#message{font-weight:bold}</style>
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script><script defer src="q6.js"></script></head>
+<body><header><h1>User Registration</h1></header><main>
+<form id="registerForm"><label for="name">Name</label><input id="name" required>
+<label for="email">Email</label><input id="email" type="email" required>
+<label for="password">Password</label><input id="password" type="password" minlength="8" required>
+<button type="submit">Register</button></form><p id="message" role="status" aria-live="polite"></p>
+</main></body></html>
