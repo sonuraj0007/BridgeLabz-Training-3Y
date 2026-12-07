@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q5 - Team Members Directory</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 850px; margin: 30px auto; padding: 20px; }
+    .department { border: 1px solid #ddd; padding: 12px; margin: 12px 0; }
+    .member { padding: 10px; margin: 6px; background: #f1f5f9; cursor: pointer; }
+    .highlight { background: #ffe69c; border: 2px solid #c28b00; }
+    .contact { display: none; color: #315b80; }
+    button { padding: 8px 12px; margin: 6px; }
+  </style>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script defer src="q5.js"></script>
+</head>
+<body>
+  <header><h1>Our Team Directory</h1></header>
+  <main>
+    <button id="toggleTeam">Collapse / Expand Team</button>
+    <button id="randomEmployee">Select Random Employee</button>
+    <div id="team">
+      <section class="department">
+        <h2 class="department-title">Development</h2>
+        <div class="members">
+          <article class="member manager"><strong>Manager: Asha</strong><p class="contact">Email: asha@example.com</p></article>
+          <article class="member report"><strong>Developer: Ravi</strong><p class="contact">Email: ravi@example.com</p></article>
+          <article class="member report"><strong>Developer: Neha</strong><p class="contact">Email: neha@example.com</p></article>
+        </div>
+      </section>
+      <section class="department">
+        <h2 class="department-title">Marketing</h2>
+        <div class="members">
+          <article class="member manager"><strong>Manager: Karan</strong><p class="contact">Email: karan@example.com</p></article>
+          <article class="member report"><strong>Designer: Isha</strong><p class="contact">Email: isha@example.com</p></article>
+          <article class="member report"><strong>Executive: Mohit</strong><p class="contact">Email: mohit@example.com</p></article>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

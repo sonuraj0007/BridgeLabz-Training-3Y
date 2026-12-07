@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q9 - Multi-jQuery Widgets</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 850px; margin: 30px auto; padding: 20px; }
+    .widget { display: inline-block; padding: 20px; margin: 8px; background: #edf2f7; border-radius: 8px; }
+    .active { background: #ccebd8; outline: 2px solid #24834d; }
+    #modal { display: none; position: fixed; inset: 0; background: #0008; }
+    #modalContent { background: white; padding: 25px; max-width: 350px; margin: 15% auto; border-radius: 8px; }
+    button { padding: 8px 12px; margin: 6px; cursor: pointer; }
+  </style>
+  <!-- Version 1: carousel and active widget -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <!-- noConflict releases the global $ so Version 2 can use it. -->
+  <script>
+    var jQv1 = jQuery.noConflict();
+  </script>
+  <!-- Version 2: notification modal and tooltips -->
+  <script src="https://code.jquery.com/jquery-2.2.4.min.js"></script>
+  <script>
+    var jQv2 = jQuery.noConflict();
+  </script>
+  <script defer src="q9.js"></script>
+</head>
+<body>
+  <header><h1>Multi-jQuery Dashboard</h1></header>
+  <main>
+    <section aria-label="Carousel">
+      <h2>Carousel (jQuery Version 1)</h2>
+      <div id="carousel" class="widget">Slide 1: Welcome</div>
+      <p id="slideNumber">1 of 5</p>
+    </section>
+    <section aria-label="Dashboard widgets">
+      <h2>Widgets</h2>
+      <div class="widget" data-tip="Shows your activity">Activity Widget</div>
+      <div class="widget" data-tip="Shows your messages">Messages Widget</div>
+      <div class="widget" data-tip="Shows your reports">Reports Widget</div>
+      <div class="widget" data-tip="Shows your tasks">Tasks Widget</div>
+      <div class="widget" data-tip="Shows your profile">Profile Widget</div>
+    </section>
+    <button id="notify">Show Notification (Version 2)</button>
+    <div id="modal" role="dialog" aria-modal="true" aria-label="Notification">
+      <div id="modalContent">
+        <h2>Notification</h2><p>You have a new dashboard update.</p>
+        <button id="closeModal">Close</button>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

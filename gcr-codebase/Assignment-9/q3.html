@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q3 - Interactive FAQ</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 760px; margin: 35px auto; padding: 20px; }
+    .faq-item { border-bottom: 1px solid #ddd; padding: 12px; }
+    .question { cursor: pointer; padding: 8px; }
+    .answer { display: none; padding: 8px; background: #f7f7f7; }
+    .answer input { padding: 7px; }
+  </style>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script defer src="q3.js"></script>
+</head>
+<body>
+  <header><h1>Frequently Asked Questions</h1></header>
+  <main>
+    <section aria-label="FAQ list">
+      <article class="faq-item"><h2 class="question">What are your opening hours?</h2><div class="answer"><p>We are open from 9 AM to 6 PM.</p><label>Ask a follow-up: <input type="text" placeholder="Type here"></label></div></article>
+      <article class="faq-item"><h2 class="question">How can I contact support?</h2><div class="answer"><p>Email support@example.com for help.</p></div></article>
+      <article class="faq-item"><h2 class="question">Do you offer refunds?</h2><div class="answer"><p>Eligible purchases can be refunded within 7 days.</p></div></article>
+      <article class="faq-item"><h2 class="question">Can I change my account details?</h2><div class="answer"><p>Yes, update them from your account settings.</p></div></article>
+      <article class="faq-item"><h2 class="question">Where can I find tutorials?</h2><div class="answer"><p>Visit the Learning section of our website.</p></div></article>
+    </section>
+  </main>
+</body>
+</html>

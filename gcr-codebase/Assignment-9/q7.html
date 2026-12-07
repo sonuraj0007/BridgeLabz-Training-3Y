@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q7 - Search Courses</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 800px; margin: 35px auto; padding: 20px; }
+    #search { width: 100%; box-sizing: border-box; padding: 10px; margin: 12px 0; }
+    .course { padding: 12px; margin: 8px 0; background: #f1f5f9; border-radius: 6px; }
+    .match { background: #fff0a8; }
+    #count { font-weight: bold; }
+  </style>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script defer src="q7.js"></script>
+</head>
+<body>
+  <header><h1>Find a Course</h1></header>
+  <main>
+    <label for="search">Search courses</label>
+    <input id="search" type="search" placeholder="Type a course name...">
+    <p id="count" aria-live="polite">5 courses found</p>
+    <section id="courseList" aria-label="Available courses">
+      <article class="course">Java Programming</article>
+      <article class="course">Web Development</article>
+      <article class="course">Cloud Computing</article>
+      <article class="course">Data Structures and Algorithms</article>
+      <article class="course">Database Management</article>
+    </section>
+    <button id="clearSearch">Clear Search</button>
+  </main>
+</body>
+</html>

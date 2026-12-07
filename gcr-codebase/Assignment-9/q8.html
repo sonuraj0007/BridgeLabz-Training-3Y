@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q8 - Dynamic Blog Posts</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 850px; margin: 30px auto; padding: 20px; }
+    .post { border: 1px solid #ddd; padding: 14px; margin: 10px 0; border-radius: 8px; }
+    .featured { background: #fff4cf; border-color: #d4a000; }
+    .tag { display: inline-block; padding: 4px 8px; margin: 4px; background: #dbeafe; border-radius: 12px; }
+    button { margin: 5px; padding: 8px 12px; }
+  </style>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script defer src="q8.js"></script>
+</head>
+<body>
+  <header><h1>Blog Admin Panel</h1></header>
+  <main>
+    <section aria-label="Post controls">
+      <button id="addPost">Add New Post</button>
+      <button id="prependPost">Prepend Featured Post</button>
+      <button id="removePost">Remove Last Post</button>
+      <button id="addTag">Add Tag to First Post</button>
+      <button id="highlightKeywords">Highlight Keywords</button>
+    </section>
+    <section id="posts" aria-label="Blog posts">
+      <article class="post"><h2>Learning JavaScript</h2><p>JavaScript makes websites interactive.</p></article>
+      <article class="post"><h2>Cloud Computing Basics</h2><p>Cloud services provide flexible resources.</p></article>
+      <article class="post"><h2>Web Development Guide</h2><p>Build accessible and responsive websites.</p></article>
+      <article class="post"><h2>Study Tips</h2><p>Practice daily to improve your skills.</p></article>
+      <article class="post"><h2>Technology Trends</h2><p>Technology continues to evolve.</p></article>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q6 - Event Subscription Panel</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 760px; margin: 35px auto; padding: 20px; }
+    li { margin: 10px 0; padding: 8px; background: #f1f5f9; }
+    button { margin-left: 8px; }
+    #message { color: #167044; font-weight: bold; min-height: 24px; }
+  </style>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script defer src="q6.js"></script>
+</head>
+<body>
+  <header><h1>Subscription Preferences</h1></header>
+  <main>
+    <p>Choose the topics you want to follow.</p>
+    <ul id="topics">
+      <li>Technology <button class="remove">Remove</button></li>
+      <li>Sports <button class="remove">Remove</button></li>
+      <li>Education <button class="remove">Remove</button></li>
+      <li>Business <button class="remove">Remove</button></li>
+      <li>Entertainment <button class="remove">Remove</button></li>
+    </ul>
+    <label for="newTopic">New topic:</label>
+    <input id="newTopic" type="text" placeholder="Enter a topic">
+    <button id="addTopic">Add Topic</button>
+    <p>
+      <button id="subscribe">Subscribe</button>
+      <button id="unsubscribe">Unsubscribe</button>
+    </p>
+    <p id="message" role="status" aria-live="polite"></p>
+  </main>
+</body>
+</html>

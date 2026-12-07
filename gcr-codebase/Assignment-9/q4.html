@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q4 - Special Offer Banner</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 850px; margin: 30px auto; padding: 20px; }
+    .banner { padding: 22px; margin: 12px 0; border-radius: 8px; background: #e8f1ff; }
+    .banner:nth-child(even) { background: #fff0df; }
+    button { margin: 5px; padding: 8px 12px; cursor: pointer; }
+  </style>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script defer src="q4.js"></script>
+</head>
+<body>
+  <header><h1>Special Offers</h1></header>
+  <main>
+    <section id="banners" aria-label="Promotional banners">
+      <article class="banner"><h2>Offer 1: Summer Sale</h2><p>Save up to 30% on selected products.</p></article>
+      <article class="banner"><h2>Offer 2: Student Deal</h2><p>Get an extra 10% student discount.</p></article>
+      <article class="banner"><h2>Offer 3: Free Delivery</h2><p>Free delivery on orders over ₹999.</p></article>
+      <article class="banner"><h2>Offer 4: Weekend Special</h2><p>Special prices every weekend.</p></article>
+      <article class="banner"><h2>Offer 5: New User Bonus</h2><p>Enjoy a welcome reward on your first order.</p></article>
+    </section>
+    <section aria-label="Banner controls">
+      <button id="hide">Hide first</button><button id="show">Show all</button>
+      <button id="slideUp">Slide Up</button><button id="slideDown">Slide Down</button>
+      <button id="fadeOut">Fade Out</button><button id="fadeIn">Fade In</button>
+    </section>
+  </main>
+</body>
+</html>

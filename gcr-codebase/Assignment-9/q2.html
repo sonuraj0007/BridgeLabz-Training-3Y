@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q2 - Product Highlight</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 900px; margin: 30px auto; padding: 20px; }
+    .products { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px; }
+    .product { border: 1px solid #ccc; border-radius: 9px; padding: 15px; cursor: pointer; position: relative; }
+    .highlight { background: #fff2bd; border: 2px solid #d69e00; }
+    .selected { color: #c0265b; font-weight: bold; }
+    .details { display: none; font-size: .9rem; color: #444; }
+    .favorite { float: right; border: 0; background: transparent; font-size: 20px; cursor: pointer; }
+    .product[data-discount] { background-color: #e8f7ed; }
+    .product[data-discount="30"] { border: 2px solid #198754; }
+  </style>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script defer src="q2.js"></script>
+</head>
+<body>
+  <header><h1>Product Highlights</h1></header>
+  <main>
+    <section class="products" aria-label="Product list">
+      <article class="product" data-stock="yes"><button class="favorite" aria-label="Favorite">♡</button><h2>Headphones</h2><p>₹1,500</p><p class="details">Wireless sound, 20-hour battery.</p></article>
+      <article class="product" data-stock="no" data-discount="30"><button class="favorite" aria-label="Favorite">♡</button><h2>Smart Watch</h2><p>₹2,100</p><p class="details">Fitness tracking and notifications.</p></article>
+      <article class="product" data-stock="yes" data-discount="10"><button class="favorite" aria-label="Favorite">♡</button><h2>Keyboard</h2><p>₹900</p><p class="details">Compact mechanical keyboard.</p></article>
+      <article class="product" data-stock="yes"><button class="favorite" aria-label="Favorite">♡</button><h2>Speaker</h2><p>₹2,500</p><p class="details">Portable Bluetooth speaker.</p></article>
+      <article class="product" data-stock="no"><button class="favorite" aria-label="Favorite">♡</button><h2>Webcam</h2><p>₹1,200</p><p class="details">Full HD video calling camera.</p></article>
+    </section>
+  </main>
+</body>
+</html>
